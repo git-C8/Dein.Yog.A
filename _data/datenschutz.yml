@@ -196,12 +196,13 @@
       ],
       "bullets": [
         "Hosting- und IT-Dienstleister (insbesondere GitHub)",
+        "Formular- und Spam-Schutz-Dienstleister (FormSubmit.co und gegebenenfalls Google reCAPTCHA)",
+        "Google Ireland Limited bzw. verbundene Google-Unternehmen (Google Maps nach aktivem Laden der Karte sowie Google Analytics 4 ausschließlich nach vorheriger Einwilligung)",
         "Anbieter von Buchungs- und Terminverwaltungssystemen (insbesondere TERMINO)",
         "Anbieter von E-Mail- und Kommunikationsdiensten (insbesondere Microsoft und WhatsApp)",
         "Steuerberatung und Buchhaltung",
         "Banken und Zahlungsdienstleister",
-        "Zuständige Behörden bei entsprechender gesetzlicher Verpflichtung",
-        "Google als Anbieter von Google Analytics 4 (nur nach vorheriger Einwilligung)"
+        "Zuständige Behörden bei entsprechender gesetzlicher Verpflichtung"
       ],
       "link_label": "Datenschutzhinweise von FormSubmit.co",
       "link_url": "https://formsubmit.co/privacy.pdf"
