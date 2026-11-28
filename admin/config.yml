@@ -367,6 +367,34 @@ collections:
           - { label: "Hinweis nach Anmeldung", name: "confirmation_note", widget: "text" }
           - { label: "Grußformel", name: "signoff", widget: "string" }
           - { label: "Unterschrift", name: "signature", widget: "string" }
+      - name: "teilnahmebedingungen"
+        label: "Teilnahmebedingungen"
+        file: "_data/teilnahmebedingungen.yml"
+        fields:
+          - { label: "Seitentitel", name: "title", widget: "string" }
+          - { label: "SEO-Beschreibung", name: "meta_description", widget: "text" }
+          - { label: "Kleine Überschrift", name: "eyebrow", widget: "string" }
+          - { label: "Einleitung", name: "intro", widget: "text" }
+          - { label: "Stand-Datum", name: "stand", widget: "string" }
+          - label: "Teilnahmebedingungen – Abschnitte"
+            name: "sections"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Abschnittsüberschrift", name: "title", widget: "string" }
+              - label: "Textabsätze"
+                name: "paragraphs"
+                widget: "list"
+                field: { label: "Absatz", name: "paragraph", widget: "text" }
+              - label: "Aufzählungspunkte"
+                name: "bullets"
+                widget: "list"
+                required: false
+                field: { label: "Punkt", name: "item", widget: "text" }
+          - { label: "Grußformel", name: "closing", widget: "string" }
+          - { label: "Unterschrift", name: "signature", widget: "string" }
+          - { label: "Abschlusssatz / Marke", name: "brand_line", widget: "string" }
+
       - name: "datenschutz"
         label: "Datenschutzerklärung"
         file: "_data/datenschutz.yml"
