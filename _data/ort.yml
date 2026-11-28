@@ -12,11 +12,11 @@ location_paragraphs:
 location_images:
   - image: /images/uploads/yoga_raum.jpeg
     alt: Yoga in persönlicher Atmosphäre
-  - image: /images/uploads/yoga_2.jpeg
+  - image: /images/uploads/yoga_4.jpeg
     alt: Achtsame Yoga-Praxis
-  - image: /images/uploads/yoga_3.jpeg
-    alt: Bewegung und Dehnung
   - image: /images/uploads/yoga_6.jpeg
+    alt: Bewegung und Dehnung
+  - image: /images/uploads/yoga_3.jpeg
     alt: Ruhe und Entspannung
 location_button_text: Jetzt anmelden!
 route_button_text: Route planen
