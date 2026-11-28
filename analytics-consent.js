@@ -69,11 +69,11 @@
   banner.innerHTML = `
     <div class="cookie-consent__copy">
       <strong>Deine Privatsphäre ist uns wichtig.</strong>
-      <p>Wir verwenden Google Analytics, um die Nutzung dieser Website anonymisiert bzw. statistisch auszuwerten und unser Angebot zu verbessern. Die Analyse wird nur mit deiner Zustimmung aktiviert. Du kannst deine Auswahl jederzeit ändern. Mehr dazu in unserer <a href="/datenschutz/">Datenschutzerklärung</a>.</p>
+      <p>Wir verwenden Google Analytics, um die Nutzung dieser Website statistisch auszuwerten und unser Angebot zu verbessern. Die Analyse wird nur mit deiner Zustimmung aktiviert. Du kannst deine Auswahl jederzeit ändern. Mehr dazu in unserer <a href="/datenschutz/">Datenschutzerklärung</a>.</p>
     </div>
     <div class="cookie-consent__actions">
       <button type="button" class="cookie-button cookie-button--secondary" data-consent="reject">Ablehnen</button>
-      <button type="button" class="cookie-button cookie-button--primary" data-consent="accept">Alle akzeptieren</button>
+      <button type="button" class="cookie-button cookie-button--primary" data-consent="accept">Statistik erlauben</button>
     </div>`;
 
   const settings = document.createElement("button");
