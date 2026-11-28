@@ -383,3 +383,16 @@
     flex-basis:36px !important;width:36px !important;min-width:36px;max-width:36px !important;height:36px !important;max-height:36px;
   }
 }
+
+
+/* Logo als Abschluss der persönlichen Vorstellung */
+.about-yoga .about-signoff{
+  margin-bottom:.65rem;
+  text-align:center;
+}
+.about-yoga .about-signoff__logo{
+  width:104px;
+  height:auto;
+  margin:1rem auto 0;
+  object-fit:contain;
+}
