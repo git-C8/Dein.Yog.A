@@ -322,6 +322,47 @@ collections:
           - { label: "Blattlinie – Überschrift", name: "editorial_heading", widget: "string" }
           - { label: "Blattlinie – Text", name: "editorial_text", widget: "text" }
 
+      - name: "kontakt"
+        label: "Kontakt & Anmeldung"
+        file: "_data/kontakt.yml"
+        fields:
+          - { label: "SEO-Beschreibung", name: "meta_description", widget: "text" }
+          - { label: "Kleine Überschrift", name: "eyebrow", widget: "string" }
+          - { label: "Seitentitel", name: "title", widget: "string" }
+          - { label: "Einleitung", name: "intro_paragraphs", widget: "list", field: { label: "Absatz", name: "paragraph", widget: "text" } }
+          - { label: "Abschlusssatz im Einstieg", name: "intro_closing", widget: "string" }
+          - { label: "Kontaktbereich – Überschrift", name: "contact_heading", widget: "string" }
+          - { label: "Name", name: "name", widget: "string" }
+          - { label: "Angebotsbezeichnung", name: "brand_line", widget: "string" }
+          - { label: "Straße und Hausnummer", name: "street", widget: "string" }
+          - { label: "PLZ und Ort", name: "postal_city", widget: "string" }
+          - { label: "Land", name: "country", widget: "string" }
+          - { label: "Telefon", name: "phone_display", widget: "string" }
+          - { label: "Telefon-Link", name: "phone_link", widget: "string" }
+          - { label: "E-Mail", name: "email", widget: "string" }
+          - { label: "Kontakt-Abschluss", name: "contact_closing", widget: "string" }
+          - { label: "Kartenüberschrift", name: "map_heading", widget: "string" }
+          - { label: "Kartenadresse", name: "map_address", widget: "string" }
+          - { label: "Google Maps Einbettungs-URL", name: "map_embed_url", widget: "string" }
+          - { label: "Google Maps Routen-Link", name: "map_link_url", widget: "string" }
+          - { label: "Karten-Ladebutton", name: "map_button_text", widget: "string" }
+          - { label: "Datenschutzhinweis zur Karte", name: "map_privacy_note", widget: "text" }
+          - { label: "Formular – Überschrift", name: "form_heading", widget: "string" }
+          - { label: "Formular – Einleitung", name: "form_intro", widget: "text" }
+          - { label: "Angebotsoptionen", name: "offer_options", widget: "list", field: { label: "Option", name: "option", widget: "string" } }
+          - { label: "Beschriftung Name", name: "name_label", widget: "string" }
+          - { label: "Beschriftung E-Mail", name: "email_label", widget: "string" }
+          - { label: "Beschriftung Telefon", name: "phone_label", widget: "string" }
+          - { label: "Beschriftung Termin", name: "date_label", widget: "string" }
+          - { label: "Beschriftung Nachricht", name: "message_label", widget: "string" }
+          - { label: "Teilnahmebedingungen – Checkboxtext", name: "terms_label", widget: "string" }
+          - { label: "Teilnahmebedingungen – Link", name: "terms_url", widget: "string", required: false }
+          - { label: "Hinweis zu Gesundheitsdaten", name: "health_note", widget: "text" }
+          - { label: "Absende-Button", name: "submit_label", widget: "string" }
+          - { label: "Erfolgsmeldung", name: "success_message", widget: "text" }
+          - { label: "Hinweis nach Anmeldung", name: "confirmation_note", widget: "text" }
+          - { label: "Grußformel", name: "signoff", widget: "string" }
+          - { label: "Unterschrift", name: "signature", widget: "string" }
       - name: "datenschutz"
         label: "Datenschutzerklärung"
         file: "_data/datenschutz.yml"
