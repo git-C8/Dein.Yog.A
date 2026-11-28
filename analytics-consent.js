@@ -2,7 +2,7 @@
    GA4 wird erst geladen, wenn Besucher:innen ausdrücklich zustimmen. */
 (() => {
   "use strict";
-  const MEASUREMENT_ID = "G-59G669H94Y";
+  const MEASUREMENT_ID = ""; // Erst nach Eintragung deiner echten GA4-Mess-ID aktivieren
   const STORAGE_KEY = "deinyoga_analytics_consent_v1";
   let currentChoice = null;
   let gaLoaded = false;
@@ -33,6 +33,7 @@
   };
 
   const loadAnalytics = () => {
+    if (!MEASUREMENT_ID) return;
     if (gaLoaded) {
       updateGoogleConsent(true);
       return;
@@ -69,11 +70,11 @@
   banner.innerHTML = `
     <div class="cookie-consent__copy">
       <strong>Deine Privatsphäre ist uns wichtig.</strong>
-      <p>Wir verwenden Google Analytics, um die Nutzung dieser Website statistisch auszuwerten und unser Angebot zu verbessern. Die Analyse wird nur mit deiner Zustimmung aktiviert. Du kannst deine Auswahl jederzeit ändern. Mehr dazu in unserer <a href="/datenschutz/">Datenschutzerklärung</a>.</p>
+      <p>Google Analytics ist für die statistische Auswertung vorgesehen, aber noch nicht technisch aktiviert. Sobald die Einrichtung abgeschlossen ist, wird die Analyse nur mit deiner Zustimmung geladen. Du kannst deine Auswahl jederzeit ändern. Mehr dazu in unserer <a href="/datenschutz/">Datenschutzerklärung</a>.</p>
     </div>
     <div class="cookie-consent__actions">
       <button type="button" class="cookie-button cookie-button--secondary" data-consent="reject">Ablehnen</button>
-      <button type="button" class="cookie-button cookie-button--primary" data-consent="accept">Statistik erlauben</button>
+      <button type="button" class="cookie-button cookie-button--primary" data-consent="accept">Einwilligung vormerken</button>
     </div>`;
 
   const settings = document.createElement("button");
