@@ -147,7 +147,7 @@
     {
       "title": "13. Google Analytics und Reichweitenmessung",
       "paragraphs": [
-        "Ich beabsichtige, Google Analytics 4 (GA4) einzusetzen, um die Nutzung meiner Website statistisch auszuwerten und mein Onlineangebot zu verbessern. Google Analytics ermöglicht insbesondere die Auswertung, welche Seiten aufgerufen werden, wie Besucher:innen mit der Website interagieren und welche technischen Geräte- und Browserinformationen dabei verwendet werden.",
+        "Ich setze Google Analytics 4 (GA4) ein, um die Nutzung meiner Website statistisch auszuwerten und mein Onlineangebot zu verbessern. Google Analytics ermöglicht insbesondere die Auswertung, welche Seiten aufgerufen werden, wie Besucher:innen mit der Website interagieren und welche technischen Geräte- und Browserinformationen dabei verwendet werden. Die technische Aktivierung erfolgt ausschließlich, wenn du zuvor im Cookie-Banner ausdrücklich zugestimmt hast.",
         "Im Rahmen der Nutzung können insbesondere Informationen über Seitenaufrufe und Interaktionen, Datum und Uhrzeit des Besuchs, Referrer- bzw. Herkunftsseite, Browser- und Geräteinformationen, ungefähre Standortinformationen sowie Online-Kennungen und Cookie-Informationen verarbeitet werden. Google gibt an, IP-Adressen von Nutzer:innen aus der EU, dem EWR, der Schweiz und dem Vereinigten Königreich nicht zu protokollieren oder zu speichern. IP-Adressen werden dort zur Ermittlung grober Standortinformationen verwendet und anschließend verworfen.",
         "Anbieter des Dienstes ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Eine Verarbeitung durch Google LLC oder andere Unternehmen der Google-Gruppe sowie eine Übermittlung in Drittländer, insbesondere in die USA, kann je nach Dienstkonfiguration und den anwendbaren Datenschutzgarantien nicht ausgeschlossen werden.",
         "Google Analytics wird nur aktiviert, wenn du zuvor über das Cookie- bzw. Einwilligungsbanner ausdrücklich in die Verwendung von Statistik- bzw. Analyse-Technologien eingewilligt hast. Die Rechtsgrundlage für das Setzen bzw. Auslesen nicht unbedingt erforderlicher Informationen auf deinem Endgerät ist deine Einwilligung gemäß § 165 Abs. 3 TKG 2021; die anschließende Verarbeitung personenbezogener Daten erfolgt auf Grundlage deiner Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO. Du kannst deine Einwilligung jederzeit mit Wirkung für die Zukunft über die Einstellungen des Cookie-Banners widerrufen.",
@@ -197,7 +197,8 @@
         "Anbieter von E-Mail- und Kommunikationsdiensten (insbesondere Microsoft und WhatsApp)",
         "Steuerberatung und Buchhaltung",
         "Banken und Zahlungsdienstleister",
-        "Zuständige Behörden bei entsprechender gesetzlicher Verpflichtung"
+        "Zuständige Behörden bei entsprechender gesetzlicher Verpflichtung",
+        "Google als Anbieter von Google Analytics 4 (nur nach vorheriger Einwilligung)"
       ],
       "link_label": "",
       "link_url": ""
