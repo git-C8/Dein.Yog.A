@@ -46,5 +46,9 @@
   "success_message": "Vielen Dank für deine Nachricht! Sie wurde an Andrea übermittelt. Ich melde mich persönlich bei dir.",
   "confirmation_note": "Deine Nachricht oder Anmeldung wird direkt an mich übermittelt. Ich melde mich persönlich bei dir und bestätige deinen Kursplatz. Erst mit meiner persönlichen Bestätigung gilt deine Anmeldung als verbindlich.",
   "signoff": "Namaste,",
-  "signature": "Andrea"
+  "signature": "Andrea",
+  "phone_heading": "Telefon",
+  "email_heading": "E-Mail",
+  "map_external_link_text": "Standort direkt in Google Maps öffnen",
+  "next_heading": "Wie geht es weiter?"
 }
