@@ -320,3 +320,66 @@
   .site-header .site-logo__lockup strong{font-size:1.5rem}
   .site-header .site-logo__icon{width:38px;height:38px;flex-basis:38px}
 }
+
+
+/* Korrektur: Logo-Schriftzug und Signet nebeneinander in einer Zeile */
+.site-header .header-inner > a.site-logo{
+  display:inline-flex !important;
+  flex:0 0 auto;
+  flex-direction:row !important;
+  align-items:center !important;
+  justify-content:flex-start;
+  gap:12px;
+  width:auto;
+  max-width:max-content;
+  margin:0;
+  padding:0;
+  text-align:left;
+  line-height:1;
+}
+.site-header .header-inner > a.site-logo .site-logo__lockup{
+  display:flex !important;
+  flex:0 0 auto;
+  flex-direction:column !important;
+  align-items:flex-start;
+  justify-content:center;
+  gap:3px;
+  width:auto;
+  margin:0;
+}
+.site-header .header-inner > a.site-logo .site-logo__lockup strong{
+  display:block;
+  margin:0;
+  font:600 1.65rem/1 var(--serif);
+  letter-spacing:.02em;
+  white-space:nowrap;
+}
+.site-header .header-inner > a.site-logo .site-logo__lockup > span{
+  display:block;
+  margin:0;
+  font:500 .58rem/1.2 var(--sans);
+  letter-spacing:.15em;
+  white-space:nowrap;
+}
+.site-header .header-inner > a.site-logo img.site-logo__icon{
+  display:block !important;
+  position:static;
+  flex:0 0 42px !important;
+  width:42px !important;
+  min-width:42px;
+  max-width:42px !important;
+  height:42px !important;
+  max-height:42px;
+  margin:0;
+  padding:0;
+  object-fit:contain;
+  border:0;
+  border-radius:0;
+}
+@media(max-width:700px){
+  .site-header .header-inner > a.site-logo{gap:8px}
+  .site-header .header-inner > a.site-logo .site-logo__lockup strong{font-size:1.42rem}
+  .site-header .header-inner > a.site-logo img.site-logo__icon{
+    flex-basis:36px !important;width:36px !important;min-width:36px;max-width:36px !important;height:36px !important;max-height:36px;
+  }
+}
