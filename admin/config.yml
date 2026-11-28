@@ -321,3 +321,30 @@ collections:
           - { label: "Umsatzsteuer – Text", name: "vat_text", widget: "text" }
           - { label: "Blattlinie – Überschrift", name: "editorial_heading", widget: "string" }
           - { label: "Blattlinie – Text", name: "editorial_text", widget: "text" }
+
+      - name: "datenschutz"
+        label: "Datenschutzerklärung"
+        file: "_data/datenschutz.yml"
+        fields:
+          - { label: "Seitentitel", name: "title", widget: "string" }
+          - { label: "SEO-Beschreibung", name: "meta_description", widget: "text" }
+          - { label: "Kleine Überschrift", name: "eyebrow", widget: "string" }
+          - { label: "Einleitung", name: "intro", widget: "text" }
+          - { label: "Stand-Datum", name: "stand", widget: "string" }
+          - label: "Datenschutz-Abschnitte"
+            name: "sections"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Abschnittsüberschrift", name: "title", widget: "string" }
+              - label: "Textabsätze"
+                name: "paragraphs"
+                widget: "list"
+                field: { label: "Absatz", name: "paragraph", widget: "text" }
+              - label: "Aufzählungspunkte"
+                name: "bullets"
+                widget: "list"
+                required: false
+                field: { label: "Punkt", name: "item", widget: "text" }
+              - { label: "Link-Beschriftung (optional)", name: "link_label", widget: "string", required: false }
+              - { label: "Link-Adresse (optional)", name: "link_url", widget: "string", required: false }
