@@ -61,9 +61,10 @@
     {
       "title": "6. Kontaktaufnahme",
       "paragraphs": [
-        "Wenn du mich per E-Mail, telefonisch oder über andere angebotene Kommunikationswege kontaktierst, verarbeite ich deine Angaben zur Bearbeitung der Anfrage und zur weiteren Kommunikation.",
-        "Dies betrifft insbesondere Namen, E-Mail-Adresse, Telefonnummer, Nachrichteninhalt und weitere freiwillige Angaben. Die Verarbeitung erfolgt zur Durchführung vorvertraglicher Maßnahmen, zur Erfüllung eines Vertrags oder auf Grundlage meines berechtigten Interesses an einer ordnungsgemäßen Bearbeitung.",
-        "Die Daten werden nur so lange aufbewahrt, wie dies für die Bearbeitung erforderlich ist oder gesetzliche Aufbewahrungspflichten bestehen."
+        "Wenn du mich per E-Mail, telefonisch oder über das Kontaktformular auf dieser Website kontaktierst, verarbeite ich deine Angaben zur Bearbeitung der Anfrage, zur Organisation von Kursanmeldungen und zur weiteren Kommunikation.",
+        "Dies betrifft insbesondere Vor- und Nachname, E-Mail-Adresse, Telefonnummer, gewünschtes Angebot bzw. Termin sowie den Inhalt deiner Nachricht und weitere freiwillige Angaben. Bitte übermittle über das Kontaktformular keine Diagnosen, medizinischen Befunde oder sonstigen besonders sensiblen Gesundheitsinformationen. Für gesundheitliche Hinweise im Zusammenhang mit einer Yogaeinheit kannst du mich persönlich kontaktieren.",
+        "Für die technische Übermittlung des Kontaktformulars nutze ich FormSubmit.co. Wenn du das Formular absendest, werden die von dir eingegebenen Daten an FormSubmit.co übermittelt, dort zur Spam-Prüfung verarbeitet und anschließend per E-Mail an mich weitergeleitet. FormSubmit.co kann dabei auch technische Informationen wie die aufrufende Seite und IP-bezogene Informationen zur Missbrauchs- und Spam-Abwehr verarbeiten. Nach Angaben des Anbieters werden Formularübermittlungen für bis zu 30 Tage gespeichert. Für den Spam-Schutz kann außerdem Google reCAPTCHA eingesetzt werden; dabei kann eine Verbindung zu Google hergestellt werden.",
+        "Die Übermittlung erfolgt zur Durchführung vorvertraglicher Maßnahmen bzw. zur Bearbeitung deiner Anfrage und – soweit eine Anmeldung erfolgt – zur Vorbereitung oder Abwicklung der Teilnahme. Soweit im Einzelfall erforderlich, stütze ich die Verarbeitung auf mein berechtigtes Interesse an einer sicheren und effizienten Kommunikation. Die Daten werden bei mir nur so lange gespeichert, wie dies zur Bearbeitung erforderlich ist oder gesetzliche Aufbewahrungspflichten bestehen. Die weitere Verarbeitung durch FormSubmit.co und gegebenenfalls Google richtet sich ergänzend nach deren Datenschutzbestimmungen."
       ],
       "bullets": [],
       "link_label": "",
@@ -158,9 +159,10 @@
       "link_url": "https://support.google.com/analytics/answer/12017362?hl=de"
     },
     {
-      "title": "14. Google Maps und Routenlink",
+      "title": "14. Google Maps und Standortkarte",
       "paragraphs": [
-        "Google Maps wird nicht als interaktive Karte eingebettet. Es ist lediglich ein externer Link zur Routen- bzw. Standortanzeige vorhanden. Erst wenn du diesen Link anklickst, wird eine Verbindung zu Google Maps hergestellt. Ab diesem Zeitpunkt erfolgt die weitere Verarbeitung nach den Datenschutzbestimmungen von Google."
+        "Auf der Kontaktseite wird eine Google-Maps-Karte nicht automatisch geladen. Zunächst wird nur ein Platzhalter angezeigt. Erst wenn du aktiv auf „Google Maps Karte laden“ klickst, wird die Karte von Google nachgeladen und eine Verbindung zu Google-Servern hergestellt. Dabei können insbesondere deine IP-Adresse, Browser- und Geräteinformationen sowie technische Verbindungsdaten an Google übermittelt werden.",
+        "Wenn du die Karte nicht laden möchtest, kannst du die Standort- bzw. Routenanzeige alternativ über einen externen Link öffnen. Für die anschließende Verarbeitung durch Google gelten die Datenschutzbestimmungen des Anbieters."
       ],
       "bullets": [],
       "link_label": "Datenschutzerklärung von Google",
@@ -189,7 +191,8 @@
     {
       "title": "17. Empfänger und Weitergabe personenbezogener Daten",
       "paragraphs": [
-        "Eine Weitergabe personenbezogener Daten erfolgt nur, soweit hierfür eine Rechtsgrundlage besteht und dies für die jeweiligen Zwecke erforderlich ist. Je nach Sachverhalt können insbesondere folgende Empfänger eingebunden sein:"
+        "Eine Weitergabe personenbezogener Daten erfolgt nur, soweit hierfür eine Rechtsgrundlage besteht und dies für die jeweiligen Zwecke erforderlich ist. Je nach Sachverhalt können insbesondere folgende Empfänger bzw. Dienstleister eingebunden sein:",
+        "FormSubmit.co (Formularübermittlung, Spam-Prüfung und Weiterleitung der Kontakt- und Anmeldedaten per E-Mail), Google bzw. Google Ireland Limited (Google Maps nach aktivem Laden der Karte sowie gegebenenfalls Google reCAPTCHA im Rahmen der Spam-Prüfung), Microsoft (E-Mail-Kommunikation über Hotmail/Outlook), GitHub (Website-Hosting), Google (Google Analytics 4 ausschließlich nach deiner Einwilligung) sowie das Bundeskanzleramt Österreich (TERMINO)."
       ],
       "bullets": [
         "Hosting- und IT-Dienstleister (insbesondere GitHub)",
@@ -200,8 +203,8 @@
         "Zuständige Behörden bei entsprechender gesetzlicher Verpflichtung",
         "Google als Anbieter von Google Analytics 4 (nur nach vorheriger Einwilligung)"
       ],
-      "link_label": "",
-      "link_url": ""
+      "link_label": "Datenschutzhinweise von FormSubmit.co",
+      "link_url": "https://formsubmit.co/privacy.pdf"
     },
     {
       "title": "18. Speicherdauer und Löschung",
