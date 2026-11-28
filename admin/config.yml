@@ -341,6 +341,10 @@ collections:
           - { label: "Telefon-Link", name: "phone_link", widget: "string" }
           - { label: "E-Mail", name: "email", widget: "string" }
           - { label: "Kontakt-Abschluss", name: "contact_closing", widget: "string" }
+          - { label: "Telefon-Überschrift", name: "phone_heading", widget: "string" }
+          - { label: "E-Mail-Überschrift", name: "email_heading", widget: "string" }
+          - { label: "Externer Kartenlink – Text", name: "map_external_link_text", widget: "string" }
+          - { label: "Weiterer Ablauf – Überschrift", name: "next_heading", widget: "string" }
           - { label: "Kartenüberschrift", name: "map_heading", widget: "string" }
           - { label: "Kartenadresse", name: "map_address", widget: "string" }
           - { label: "Google Maps Einbettungs-URL", name: "map_embed_url", widget: "string" }
