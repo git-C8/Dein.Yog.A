@@ -331,6 +331,9 @@ collections:
           - { label: "Kleine Überschrift", name: "eyebrow", widget: "string" }
           - { label: "Einleitung", name: "intro", widget: "text" }
           - { label: "Stand-Datum", name: "stand", widget: "string" }
+          - { label: "Hinweis vor Kontaktlink", name: "contact_note", widget: "string" }
+          - { label: "Kontaktlink-Text", name: "contact_link_text", widget: "string" }
+          - { label: "Kontakt-E-Mail", name: "contact_email", widget: "string" }
           - label: "Datenschutz-Abschnitte"
             name: "sections"
             widget: "list"
