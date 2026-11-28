@@ -40,7 +40,7 @@
   "date_label": "Gewünschter Kurs / Termin",
   "message_label": "Deine Nachricht / Anmerkungen",
   "terms_label": "Ich habe die Teilnahmebedingungen gelesen und akzeptiere sie.",
-  "terms_url": "",
+  "terms_url": "/teilnahmebedingungen/",
   "health_note": "Bitte übermittle über dieses Formular keine medizinischen Diagnosen, Befunde oder ausführlichen Gesundheitsinformationen. Besondere gesundheitliche Hinweise kannst du mir persönlich mitteilen.",
   "submit_label": "Anmeldung / Anfrage absenden",
   "success_message": "Vielen Dank für deine Nachricht! Sie wurde an Andrea übermittelt. Ich melde mich persönlich bei dir.",
