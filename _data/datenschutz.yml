@@ -1,0 +1,268 @@
+{
+  "title": "Datenschutzerklärung",
+  "meta_description": "Informationen zur Verarbeitung personenbezogener Daten bei Dein.Yog.A – Andrea Wimmer.",
+  "eyebrow": "Dein.Yog.A · Datenschutz",
+  "intro": "Der Schutz deiner persönlichen Daten ist mir ein wichtiges Anliegen. Hier erfährst du, welche personenbezogenen Daten im Zusammenhang mit dieser Website und meinen Angeboten verarbeitet werden.",
+  "stand": "28. November 2026",
+  "sections": [
+    {
+      "title": "1. Verantwortliche Person",
+      "paragraphs": [
+        "Verantwortlich ist Mag. Andrea Wimmer, Dein.Yog.A, Im Jägerfeld 10, 2100 Korneuburg, Österreich.",
+        "Telefon: +43 664 9322789 · E-Mail: andrea.wimmer@hotmail.com · Website: https://dein-yoga.at",
+        "Die Verarbeitung erfolgt auf Grundlage der geltenden datenschutzrechtlichen Bestimmungen, insbesondere DSGVO, österreichischem DSG und – soweit anwendbar – TKG 2021."
+      ],
+      "bullets": [],
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "title": "2. Grundsätze und Zwecke der Datenverarbeitung",
+      "paragraphs": [
+        "Ich verarbeite personenbezogene Daten nur für festgelegte und rechtmäßige Zwecke und beschränke die Verarbeitung auf jene Daten, die für den jeweiligen Zweck erforderlich sind.",
+        "Je nach Nutzung können Stamm- und Kontaktdaten, E-Mail-Adressen, Telefonnummern, Kurs- und Buchungsangaben, Kommunikationsinhalte, Rechnungs- und Zahlungsinformationen, freiwillig mitgeteilte Gesundheitsinformationen sowie technische Zugriffsdaten verarbeitet werden.",
+        "Die Verarbeitung dient der Bereitstellung und Sicherheit der Website, der Beantwortung von Anfragen, der Organisation und Durchführung meiner Yogaangebote, der Abwicklung von Buchungen und Zahlungen sowie der Erfüllung gesetzlicher Pflichten."
+      ],
+      "bullets": [],
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "title": "3. Websitebesuch und technische Zugriffsdaten",
+      "paragraphs": [
+        "Beim Aufruf der Website können technisch erforderliche Zugriffsdaten verarbeitet werden. Dazu gehören insbesondere IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene Seiten und Dateien, Browser- und Betriebssysteminformationen, Referrer-URL sowie technische Status- und Fehlermeldungen.",
+        "Diese Informationen dienen der technischen Bereitstellung, Stabilität und Sicherheit der Website sowie der Erkennung und Abwehr missbräuchlicher Zugriffe. Soweit die gesetzlichen Voraussetzungen vorliegen, erfolgt die Verarbeitung auf Grundlage meines berechtigten Interesses gemäß Art. 6 Abs. 1 lit. f DSGVO."
+      ],
+      "bullets": [],
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "title": "4. Hosting über GitHub Pages",
+      "paragraphs": [
+        "Die Website wird über GitHub Pages bereitgestellt. Beim Aufruf können durch GitHub technische Zugriffsdaten, insbesondere IP-Adresse, Zeitpunkt und technische Informationen zur Anfrage, verarbeitet und in Server- bzw. Sicherheitsprotokollen erfasst werden.",
+        "Anbieter ist GitHub, Inc. beziehungsweise die für den jeweiligen Dienst zuständige GitHub-Gesellschaft. Die konkrete Hosting-Konfiguration, maßgebliche Vertragseinheit, allfällige Datenübermittlungen und Speicherfristen sind anhand der aktuellen Dienstbedingungen zu beurteilen."
+      ],
+      "bullets": [],
+      "link_label": "GitHub Privacy Statement",
+      "link_url": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+    },
+    {
+      "title": "5. Schriftarten (Google Fonts)",
+      "paragraphs": [
+        "Für die Darstellung der Website werden derzeit Cormorant Garamond und Plus Jakarta Sans über Google Fonts geladen. Beim Aufruf stellt der Browser daher eine Verbindung zu Servern von Google her. Dabei wird insbesondere die IP-Adresse sowie technische Browserinformation an Google übermittelt.",
+        "Die lokale Speicherung der Schriftdateien ist vorgesehen, um diese externe Verbindung künftig zu vermeiden. Solange die Schriftarten tatsächlich über Google Fonts geladen werden, bleibt Google als externer Dienst eingebunden. Nach einer Umstellung auf lokal gespeicherte Schriftdateien ist dieser Abschnitt entsprechend zu aktualisieren."
+      ],
+      "bullets": [],
+      "link_label": "Informationen von Google Fonts",
+      "link_url": "https://fonts.googleblog.com/2022/11/your-privacy-and-google-fonts.html"
+    },
+    {
+      "title": "6. Kontaktaufnahme",
+      "paragraphs": [
+        "Wenn du mich per E-Mail, telefonisch oder über andere angebotene Kommunikationswege kontaktierst, verarbeite ich deine Angaben zur Bearbeitung der Anfrage und zur weiteren Kommunikation.",
+        "Dies betrifft insbesondere Namen, E-Mail-Adresse, Telefonnummer, Nachrichteninhalt und weitere freiwillige Angaben. Die Verarbeitung erfolgt zur Durchführung vorvertraglicher Maßnahmen, zur Erfüllung eines Vertrags oder auf Grundlage meines berechtigten Interesses an einer ordnungsgemäßen Bearbeitung.",
+        "Die Daten werden nur so lange aufbewahrt, wie dies für die Bearbeitung erforderlich ist oder gesetzliche Aufbewahrungspflichten bestehen."
+      ],
+      "bullets": [],
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "title": "7. Yoga-Anmeldungen und Terminverwaltung über TERMINO",
+      "paragraphs": [
+        "Für die Terminverwaltung und Buchung von Yogaeinheiten wird TERMINO (termino.gv.at) verwendet. Bei einer Buchungsliste werden die von dir eingetragenen Angaben – insbesondere Name und E-Mail-Adresse sowie gegebenenfalls weitere freiwillige Angaben – auf der Plattform verarbeitet.",
+        "TERMINO wird vom Bundeskanzleramt Österreich betrieben. Laut Datenschutzerklärung ist das Bundeskanzleramt für die Verarbeitung im Zusammenhang mit der Bereitstellung der Plattform verantwortlich. Für die Inhalte und Angaben, die ich als Initiatorin einer Buchungsliste abfrage, bin ich selbst verantwortlich. Laut Anbieter erfolgt die Speicherung und Verarbeitung in Österreich.",
+        "Die Angaben dienen der Verwaltung von Anmeldungen, der Zuordnung von Buchungen, Bestätigungen und organisatorischen Informationen. Bitte trage nur jene Angaben ein, die für die Buchung erforderlich sind. Löschfristen auf der Plattform richten sich nach den Angaben von TERMINO."
+      ],
+      "bullets": [],
+      "link_label": "Datenschutzerklärung von TERMINO",
+      "link_url": "https://www.termino.gv.at/meet/de/privatsphaere"
+    },
+    {
+      "title": "8. Kommunikation über WhatsApp",
+      "paragraphs": [
+        "Für die direkte und freiwillige Kommunikation im Zusammenhang mit meinen Yogaangeboten kann WhatsApp verwendet werden. Dabei können insbesondere Telefonnummer, Profilinformationen sowie Nachrichten- und Kommunikationsinhalte verarbeitet werden.",
+        "WhatsApp ist für Nutzer:innen in der Europäischen Region ein Dienst der WhatsApp Ireland Limited. Für die Verarbeitung durch WhatsApp gelten zusätzlich die Datenschutzbestimmungen des Anbieters. Die Nutzung ist freiwillig; alternativ kannst du mich per E-Mail oder telefonisch kontaktieren.",
+        "Bitte übermittle über WhatsApp keine ausführlichen medizinischen Befunde, Diagnosen oder sonstigen besonders sensiblen Gesundheitsinformationen."
+      ],
+      "bullets": [],
+      "link_label": "Datenschutzbestimmungen von WhatsApp",
+      "link_url": "https://www.whatsapp.com/legal/privacy-policy-eea"
+    },
+    {
+      "title": "9. Freiwillige Angaben zu gesundheitlichen Besonderheiten",
+      "paragraphs": [
+        "Im Rahmen meiner Yogaeinheiten kann es sinnvoll sein, mich über körperliche Einschränkungen, Verletzungen oder andere gesundheitliche Besonderheiten zu informieren, damit ich die Einheit angemessen gestalten kann.",
+        "Solche Angaben können Gesundheitsdaten im Sinne des Art. 9 DSGVO sein und unterliegen besonderem Schutz. Die Mitteilung ist freiwillig. Bitte teile nur jene Informationen mit, die für die sichere und angemessene Gestaltung der jeweiligen Yogaeinheit relevant sind.",
+        "Soweit die Verarbeitung auf einer Einwilligung beruht, erfolgt sie ausdrücklich und freiwillig gemäß Art. 9 Abs. 2 lit. a DSGVO in Verbindung mit Art. 6 Abs. 1 lit. a DSGVO. Eine Einwilligung kann jederzeit mit Wirkung für die Zukunft widerrufen werden. Die Informationen werden nur so lange aufbewahrt, wie sie für den jeweiligen Zweck benötigt werden, sofern keine andere gesetzliche Grundlage besteht.",
+        "Eine Ablehnung oder ein Widerruf kann dazu führen, dass bestimmte Übungen nicht individuell angepasst werden können."
+      ],
+      "bullets": [
+        "Rücken- und Nackenbeschwerden",
+        "Schulter- oder Knieprobleme",
+        "Bewegungseinschränkungen oder Verletzungen",
+        "Schwangerschaft",
+        "Sonstige für die Yogaeinheit relevante gesundheitliche Besonderheiten"
+      ],
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "title": "10. Firmenkunden und individuelle Angebotsanfragen",
+      "paragraphs": [
+        "Bei Anfragen im Namen eines Unternehmens zu Firmenyoga, Bewegungs- oder Entspannungseinheiten verarbeite ich die bekannt gegebenen Daten zur Bearbeitung der Anfrage, zur Erstellung eines individuellen Angebots und gegebenenfalls zur späteren Vertragsabwicklung."
+      ],
+      "bullets": [
+        "Unternehmensname und Name der Ansprechperson",
+        "Geschäftliche Kontaktdaten und Telefonnummer",
+        "Gewünschtes Angebotsformat und ungefähre Teilnehmerzahl",
+        "Veranstaltungsort und gewünschte Termine bzw. zeitlicher Rhythmus",
+        "Nachrichteninhalte"
+      ],
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "title": "11. Rechnungslegung und Zahlungsabwicklung",
+      "paragraphs": [
+        "Zur Abwicklung von Buchungen und zur Erfüllung steuerlicher und unternehmensrechtlicher Verpflichtungen verarbeite ich erforderliche Rechnungs- und Zahlungsdaten, insbesondere Name, gegebenenfalls Rechnungsanschrift, Rechnungsdaten, Leistungsbeschreibung, Rechnungsbetrag und Zahlungsstatus.",
+        "Die Verarbeitung erfolgt zur Vertragserfüllung und zur Erfüllung gesetzlicher Verpflichtungen. Rechnungs- und Buchhaltungsunterlagen werden entsprechend den geltenden gesetzlichen Aufbewahrungspflichten gespeichert."
+      ],
+      "bullets": [],
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "title": "12. Newsletter und elektronische Informationen",
+      "paragraphs": [
+        "Ein Newsletter mit Informationen über Yogaangebote, Kurse, Termine, Retreats und Neuigkeiten ist derzeit noch nicht eingerichtet. Sollte ein Newsletter künftig angeboten werden, erfolgt die Anmeldung freiwillig und unabhängig von einer Yoga-Anmeldung oder Buchung.",
+        "Vor Einführung werden der konkrete Versanddienstleister und die damit verbundenen Datenverarbeitungen ergänzt. Der Versand erfolgt erst nach entsprechender ausdrücklicher Einwilligung. Jede Newsletter-Nachricht wird eine einfache Abmeldemöglichkeit enthalten. Eine allfällige Auswertung von Öffnungen oder Klicks wird vorab gesondert geprüft und transparent beschrieben."
+      ],
+      "bullets": [],
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "title": "13. Google Analytics und Reichweitenmessung",
+      "paragraphs": [
+        "Auf dieser Website wird derzeit kein Google Analytics eingesetzt. Es findet daher keine durch Google Analytics veranlasste statistische Auswertung des Besuchsverhaltens statt. Sollte künftig ein Analysewerkzeug eingesetzt werden, wird diese Datenschutzerklärung vor dessen Aktivierung ergänzt und erforderliche Einwilligungen werden eingeholt."
+      ],
+      "bullets": [],
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "title": "14. Google Maps und Routenlink",
+      "paragraphs": [
+        "Google Maps wird nicht als interaktive Karte eingebettet. Es ist lediglich ein externer Link zur Routen- bzw. Standortanzeige vorhanden. Erst wenn du diesen Link anklickst, wird eine Verbindung zu Google Maps hergestellt. Ab diesem Zeitpunkt erfolgt die weitere Verarbeitung nach den Datenschutzbestimmungen von Google."
+      ],
+      "bullets": [],
+      "link_label": "Datenschutzerklärung von Google",
+      "link_url": "https://policies.google.com/privacy"
+    },
+    {
+      "title": "15. Social Media",
+      "paragraphs": [
+        "Auf der Website befinden sich einfache Verlinkungen zu den Social-Media-Auftritten von Dein.Yog.A auf Facebook und Instagram. Es werden keine Social-Media-Feeds oder Beiträge direkt eingebettet. Beim bloßen Besuch der Website werden durch diese Links keine Social-Media-Inhalte automatisch geladen. Erst beim Anklicken eines Links wird eine Verbindung zur jeweiligen Plattform hergestellt.",
+        "Für die anschließende Verarbeitung gelten die Datenschutzbestimmungen des jeweiligen Plattformbetreibers."
+      ],
+      "bullets": [],
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "title": "16. E-Mail-Kommunikation über Hotmail / Outlook",
+      "paragraphs": [
+        "Für die geschäftliche Kommunikation wird derzeit eine E-Mail-Adresse von Hotmail beziehungsweise Outlook verwendet. Dabei können personenbezogene Daten verarbeitet und gespeichert werden, die im Rahmen von Anfragen, Anmeldungen, Buchungen, Rechnungen und der laufenden Kommunikation übermittelt werden.",
+        "Microsoft ist als Anbieter des verwendeten E-Mail-Dienstes in die technische Bereitstellung eingebunden. Die Verarbeitung erfolgt zur Bearbeitung von Anfragen, zur Kommunikation mit Teilnehmer:innen und Firmenkunden sowie zur Erfüllung vertraglicher und gesetzlicher Verpflichtungen. Für die konkrete Microsoft-Dienstleistung und mögliche internationale Datenübermittlungen gelten die Informationen und Einstellungen des Anbieters."
+      ],
+      "bullets": [],
+      "link_label": "Microsoft Privacy Statement",
+      "link_url": "https://www.microsoft.com/privacy/privacystatement"
+    },
+    {
+      "title": "17. Empfänger und Weitergabe personenbezogener Daten",
+      "paragraphs": [
+        "Eine Weitergabe personenbezogener Daten erfolgt nur, soweit hierfür eine Rechtsgrundlage besteht und dies für die jeweiligen Zwecke erforderlich ist. Je nach Sachverhalt können insbesondere folgende Empfänger eingebunden sein:"
+      ],
+      "bullets": [
+        "Hosting- und IT-Dienstleister (insbesondere GitHub)",
+        "Anbieter von Buchungs- und Terminverwaltungssystemen (insbesondere TERMINO)",
+        "Anbieter von E-Mail- und Kommunikationsdiensten (insbesondere Microsoft und WhatsApp)",
+        "Steuerberatung und Buchhaltung",
+        "Banken und Zahlungsdienstleister",
+        "Zuständige Behörden bei entsprechender gesetzlicher Verpflichtung"
+      ],
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "title": "18. Speicherdauer und Löschung",
+      "paragraphs": [
+        "Personenbezogene Daten werden grundsätzlich nur so lange gespeichert, wie dies für den jeweiligen Verarbeitungszweck erforderlich ist. Die konkrete Speicherdauer richtet sich nach der Art der Daten und dem jeweiligen Zweck."
+      ],
+      "bullets": [
+        "Kontaktanfragen werden nach abschließender Bearbeitung gelöscht, sofern keine weitere Aufbewahrungsgrundlage besteht.",
+        "Buchungs- und Vertragsdaten werden entsprechend den vertraglichen und gesetzlichen Erfordernissen aufbewahrt.",
+        "Rechnungs- und Buchhaltungsunterlagen unterliegen den gesetzlichen Aufbewahrungspflichten.",
+        "Gesundheitsbezogene Informationen werden nur für den erforderlichen Zweck und Zeitraum verarbeitet.",
+        "Newsletterdaten werden nach Widerruf aus dem aktiven Verteiler entfernt; erforderliche Nachweise können in eingeschränkter Form aufbewahrt werden.",
+        "Technische Zugriffsdaten werden entsprechend den Sicherheits- und Speicherregelungen des Hostinganbieters verarbeitet."
+      ],
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "title": "19. Datensicherheit",
+      "paragraphs": [
+        "Zum Schutz personenbezogener Daten werden angemessene technische und organisatorische Maßnahmen eingesetzt und bei Bedarf angepasst."
+      ],
+      "bullets": [
+        "Verschlüsselte Datenübertragung über HTTPS",
+        "Beschränkung von Zugriffsrechten",
+        "Sichere Verwaltung von Zugangsdaten",
+        "Regelmäßige Aktualisierung der eingesetzten Systeme",
+        "Geschützte Datensicherungen und sorgfältiger Umgang mit vertraulichen Informationen"
+      ],
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "title": "20. Rechte betroffener Personen",
+      "paragraphs": [
+        "Dir stehen im Rahmen der gesetzlichen Voraussetzungen insbesondere folgende Rechte zu:"
+      ],
+      "bullets": [
+        "Recht auf Auskunft über deine gespeicherten personenbezogenen Daten",
+        "Recht auf Berichtigung unrichtiger Daten",
+        "Recht auf Löschung deiner Daten",
+        "Recht auf Einschränkung der Verarbeitung",
+        "Recht auf Datenübertragbarkeit",
+        "Recht auf Widerspruch gegen bestimmte Verarbeitungen",
+        "Recht auf Widerruf einer erteilten Einwilligung mit Wirkung für die Zukunft"
+      ],
+      "link_label": "",
+      "link_url": ""
+    },
+    {
+      "title": "21. Beschwerderecht",
+      "paragraphs": [
+        "Wenn du der Ansicht bist, dass die Verarbeitung deiner personenbezogenen Daten gegen geltende Datenschutzbestimmungen verstößt, hast du das Recht, dich bei der zuständigen Datenschutzaufsichtsbehörde zu beschweren.",
+        "Österreichische Datenschutzbehörde · Barichgasse 40–42 · 1030 Wien · Website: https://www.dsb.gv.at/"
+      ],
+      "bullets": [],
+      "link_label": "Website der Österreichischen Datenschutzbehörde",
+      "link_url": "https://www.dsb.gv.at/"
+    },
+    {
+      "title": "22. Änderungen dieser Datenschutzerklärung",
+      "paragraphs": [
+        "Ich behalte mir vor, diese Datenschutzerklärung anzupassen, wenn sich gesetzliche Anforderungen, technische Funktionen, eingesetzte Dienstleister oder die angebotenen Leistungen von Dein.Yog.A ändern. Es gilt jeweils die auf dieser Website veröffentlichte aktuelle Fassung."
+      ],
+      "bullets": [],
+      "link_label": "",
+      "link_url": ""
+    }
+  ]
+}
