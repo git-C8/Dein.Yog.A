@@ -396,3 +396,14 @@
   margin:1rem auto 0;
   object-fit:contain;
 }
+
+
+/* Footer: Dein.Yog.A im gleichen Stil wie die Spaltenüberschriften */
+.site-footer .footer-grid > div:first-child > .site-logo{
+  display:block;
+  margin:0 0 1rem;
+  color:#f8f6f1;
+  font:700 .78rem/1.2 var(--sans);
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
