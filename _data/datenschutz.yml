@@ -48,14 +48,15 @@
       "link_url": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
     },
     {
-      "title": "5. Schriftarten (Google Fonts)",
+      "title": "5. Schriftarten (lokale Schriftdateien und Google Fonts)",
       "paragraphs": [
-        "Für die Darstellung der Website werden derzeit Cormorant Garamond und Plus Jakarta Sans über Google Fonts geladen. Beim Aufruf stellt der Browser daher eine Verbindung zu Servern von Google her. Dabei wird insbesondere die IP-Adresse sowie technische Browserinformation an Google übermittelt.",
-        "Die lokale Speicherung der Schriftdateien ist vorgesehen, um diese externe Verbindung künftig zu vermeiden. Solange die Schriftarten tatsächlich über Google Fonts geladen werden, bleibt Google als externer Dienst eingebunden. Nach einer Umstellung auf lokal gespeicherte Schriftdateien ist dieser Abschnitt entsprechend zu aktualisieren."
+        "Für die Gestaltung der Website werden die Schriftarten Cormorant Garamond und Plus Jakarta Sans verwendet. Diese Schriftarten können entweder direkt von dieser Website aus lokal gespeicherten Schriftdateien (zum Beispiel WOFF2-Dateien) geladen oder über den Dienst Google Fonts von Servern der Google Ireland Limited beziehungsweise verbundener Google-Unternehmen abgerufen werden.",
+        "Beim Laden lokal gespeicherter Schriftdateien wird zur Darstellung der Schrift keine Verbindung zu Google Fonts hergestellt und es werden aus diesem Grund keine Schriftabrufdaten an Google übermittelt. Werden die Schriftarten hingegen über Google Fonts geladen, stellt der Browser eine Verbindung zu Google-Servern her. Dabei können insbesondere die IP-Adresse, Browserinformationen und technische Verbindungsdaten übermittelt werden.",
+        "Welche Variante tatsächlich verwendet wird, richtet sich nach der technischen Einbindung, die zum Zeitpunkt des Websitebesuchs aktiv ist. Die Website kann so konfiguriert werden, dass ausschließlich lokal gespeicherte Schriftdateien verwendet werden; in diesem Fall entfällt die beschriebene Übermittlung an Google im Zusammenhang mit dem Schriftabruf."
       ],
       "bullets": [],
-      "link_label": "Informationen von Google Fonts",
-      "link_url": "https://fonts.googleblog.com/2022/11/your-privacy-and-google-fonts.html"
+      "link_label": "Datenschutzhinweise von Google",
+      "link_url": "https://policies.google.com/privacy"
     },
     {
       "title": "6. Kontaktaufnahme",
@@ -146,11 +147,15 @@
     {
       "title": "13. Google Analytics und Reichweitenmessung",
       "paragraphs": [
-        "Auf dieser Website wird derzeit kein Google Analytics eingesetzt. Es findet daher keine durch Google Analytics veranlasste statistische Auswertung des Besuchsverhaltens statt. Sollte künftig ein Analysewerkzeug eingesetzt werden, wird diese Datenschutzerklärung vor dessen Aktivierung ergänzt und erforderliche Einwilligungen werden eingeholt."
+        "Ich beabsichtige, Google Analytics 4 (GA4) einzusetzen, um die Nutzung meiner Website statistisch auszuwerten und mein Onlineangebot zu verbessern. Google Analytics ermöglicht insbesondere die Auswertung, welche Seiten aufgerufen werden, wie Besucher:innen mit der Website interagieren und welche technischen Geräte- und Browserinformationen dabei verwendet werden.",
+        "Im Rahmen der Nutzung können insbesondere Informationen über Seitenaufrufe und Interaktionen, Datum und Uhrzeit des Besuchs, Referrer- bzw. Herkunftsseite, Browser- und Geräteinformationen, ungefähre Standortinformationen sowie Online-Kennungen und Cookie-Informationen verarbeitet werden. Google gibt an, IP-Adressen von Nutzer:innen aus der EU, dem EWR, der Schweiz und dem Vereinigten Königreich nicht zu protokollieren oder zu speichern. IP-Adressen werden dort zur Ermittlung grober Standortinformationen verwendet und anschließend verworfen.",
+        "Anbieter des Dienstes ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Eine Verarbeitung durch Google LLC oder andere Unternehmen der Google-Gruppe sowie eine Übermittlung in Drittländer, insbesondere in die USA, kann je nach Dienstkonfiguration und den anwendbaren Datenschutzgarantien nicht ausgeschlossen werden.",
+        "Google Analytics wird nur aktiviert, wenn du zuvor über das Cookie- bzw. Einwilligungsbanner ausdrücklich in die Verwendung von Statistik- bzw. Analyse-Technologien eingewilligt hast. Die Rechtsgrundlage für das Setzen bzw. Auslesen nicht unbedingt erforderlicher Informationen auf deinem Endgerät ist deine Einwilligung gemäß § 165 Abs. 3 TKG 2021; die anschließende Verarbeitung personenbezogener Daten erfolgt auf Grundlage deiner Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO. Du kannst deine Einwilligung jederzeit mit Wirkung für die Zukunft über die Einstellungen des Cookie-Banners widerrufen.",
+        "Die Speicherdauer der in Google Analytics verarbeiteten nutzer- und ereignisbezogenen Daten richtet sich nach der in der Google-Analytics-Property gewählten Aufbewahrungseinstellung. Diese wird nach der technischen Einrichtung festgelegt und in dieser Datenschutzerklärung bei Bedarf konkretisiert. Google verarbeitet die Daten außerdem nach den eigenen Datenschutzbestimmungen."
       ],
       "bullets": [],
-      "link_label": "",
-      "link_url": ""
+      "link_label": "Google-Informationen zu Datenschutz und Analytics",
+      "link_url": "https://support.google.com/analytics/answer/12017362?hl=de"
     },
     {
       "title": "14. Google Maps und Routenlink",
