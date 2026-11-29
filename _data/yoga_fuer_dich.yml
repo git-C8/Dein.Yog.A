@@ -101,8 +101,9 @@ modelle:
       leistungen:
         - Wähle zu Beginn der Winter.Journey deine 10 Wunscheinheiten aus.
         - Sichere dir damit deine Plätze für die ausgewählten Termine.
-        - Bereits gebuchte Einheiten können innerhalb der Winter.Journey auf
-          andere verfügbare Termine umgebucht werden.
+        - Bereits gebuchte Einheiten können bis 24 h vor dem vereinbarten Termin
+          innerhalb der Winter.Journey auf andere verfügbare Termine umgebucht
+          werden.
     - titel: Einzel-Einheit
       preis: 20 €
       umfang: Einzelbuchung
