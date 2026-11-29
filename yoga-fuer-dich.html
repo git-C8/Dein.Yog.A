@@ -38,7 +38,7 @@
 <a class="btn" href="{{ site.data.yoga_fuer_dich.erklaerung.button_link | relative_url }}">{{ site.data.yoga_fuer_dich.erklaerung.button_text | escape }}</a>
 </div></section>
 
-<section class="section section-sand yoga-journey"><div class="container">
+<section id="winter-journey" class="section section-sand yoga-journey"><div class="container">
 <div class="section-heading"><span class="eyebrow">{{ site.data.yoga_fuer_dich.journey.eyebrow | escape }}</span><h2>{{ site.data.yoga_fuer_dich.journey.titel | escape }}</h2><p class="lead">{{ site.data.yoga_fuer_dich.journey.einleitung | escape }}</p></div>
 <div class="schedule-wrap"><table class="schedule-table"><thead><tr><th>Woche</th><th>{{ site.data.yoga_fuer_dich.journey.montag_label | escape }}<span>{{ site.data.yoga_fuer_dich.journey.zeit | escape }}</span></th><th>{{ site.data.yoga_fuer_dich.journey.donnerstag_label | escape }}<span>{{ site.data.yoga_fuer_dich.journey.zeit | escape }}</span></th></tr></thead><tbody>
 {% for woche in site.data.yoga_fuer_dich.journey.wochen %}<tr><th scope="row">{{ forloop.index }}</th><td>{% if woche.montag != "" %}{{ woche.montag | escape }}{% else %}–{% endif %}</td><td>{% if woche.donnerstag != "" %}{{ woche.donnerstag | escape }}{% else %}–{% endif %}</td></tr>{% endfor %}
