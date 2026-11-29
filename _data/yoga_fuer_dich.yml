@@ -1,134 +1,168 @@
-seitentitel: "Dein.Yog.A für Dich"
+seitentitel: Dein.Yog.A für Dich
 erklaerung:
-  eyebrow: "Dein Yoga. Deine Ziele."
-  titel: "Yoga ist so individuell wie du selbst."
-  text: "Yoga ist so individuell wie du selbst. Bei Dein.Yog.A findest du sowohl saisonale Yoga Journeys mit fixen Terminen und einem abgestimmten Stundenkonzept als auch ganz persönliche Yoga-Erlebnisse, die sich nach deinen Wünschen und Zielen richten. Ob du alleine in einer Einzelstunde, gemeinsam mit Freunden oder in einer Gruppe von bis zu sieben Personen praktizieren möchtest – wir gestalten deine ganz persönliche Yoga-Reise. Gemeinsam definieren wir deine Schwerpunkte und entwickeln daraus ein passendes Konzept für Körper, Atem und mentale Balance. Ab fünf Einheiten entsteht so deine individuelle Yoga Journey – ganz auf dich und deine Gruppe abgestimmt."
-  schlusssatz: "Dein Yoga. Deine Ziele. Deine ganz persönliche Journey."
-  button_text: "Hier anfragen"
-  button_link: "/kontakt/"
+  eyebrow: Dein Yoga. Deine Ziele.
+  titel: Yoga ist so individuell wie du selbst.
+  text: Yoga ist so individuell wie du selbst. Bei Dein.Yog.A findest du sowohl
+    saisonale Yoga Journeys mit fixen Terminen und einem abgestimmten
+    Stundenkonzept als auch ganz persönliche Yoga-Erlebnisse, die sich nach
+    deinen Wünschen und Zielen richten. Ob du alleine in einer Einzelstunde,
+    gemeinsam mit Freunden oder in einer Gruppe von bis zu sieben Personen
+    praktizieren möchtest – wir gestalten deine ganz persönliche Yoga-Reise.
+    Gemeinsam definieren wir deine Schwerpunkte und entwickeln daraus ein
+    passendes Konzept für Körper, Atem und mentale Balance. Ab fünf Einheiten
+    entsteht so deine individuelle Yoga Journey – ganz auf dich und deine Gruppe
+    abgestimmt.
+  schlusssatz: Dein Yoga. Deine Ziele. Deine ganz persönliche Journey.
+  button_text: Hier anfragen
+  button_link: /kontakt/
 journey:
-  eyebrow: "Jänner bis März 2027"
-  titel: "Dein.Yog.A – Winter.Journey"
-  einleitung: "Nimm Dir Zeit, um anzukommen, durchzuatmen und neue Kraft zu schöpfen. Die saisonalen Einheiten begleiten Dich mit achtsamer Bewegung, kräftigenden Flows und tiefer Entspannung."
-  montag_label: "Montagskurs"
-  donnerstag_label: "Donnerstagskurs"
-  zeit: "19:00–20:15 Uhr"
+  einleitung: Nimm Dir Zeit, um anzukommen, durchzuatmen und neue Kraft zu
+    schöpfen. Die saisonalen Einheiten begleiten Dich mit achtsamer Bewegung,
+    kräftigenden Flows und tiefer Entspannung.
+  montag_label: Montagskurs
+  titel: Dein.Yog.A – Winter.Journey
   wochen:
     - montag: ""
-      donnerstag: "07.01.2027"
-    - montag: "11.01.2027"
-      donnerstag: "14.01.2027"
-    - montag: "18.01.2027"
-      donnerstag: "21.01.2027"
-    - montag: "25.01.2027"
-      donnerstag: "28.01.2027"
-    - montag: "08.02.2027"
-      donnerstag: "11.02.2027"
-    - montag: "15.02.2027"
-      donnerstag: "18.02.2027"
-    - montag: "22.02.2027"
-      donnerstag: "25.02.2027"
-    - montag: "01.03.2027"
-      donnerstag: "04.03.2027"
-    - montag: "08.03.2027"
-      donnerstag: "11.03.2027"
-    - montag: "15.03.2027"
-      donnerstag: "18.03.2027"
-    - montag: "22.03.2027"
-      donnerstag: "25.03.2027"
-    - montag: "29.03.2027"
+      donnerstag: 07.01.2027
+    - montag: 11.01.2027
+      donnerstag: 14.01.2027
+    - montag: 18.01.2027
+      donnerstag: 21.01.2027
+    - montag: 25.01.2027
+      donnerstag: 28.01.2027
+    - montag: 08.02.2027
+      donnerstag: 11.02.2027
+    - montag: 15.02.2027
+      donnerstag: 18.02.2027
+    - montag: 22.02.2027
+      donnerstag: 25.02.2027
+    - montag: 01.03.2027
+      donnerstag: 04.03.2027
+    - montag: 08.03.2027
+      donnerstag: 11.03.2027
+    - montag: 15.03.2027
+      donnerstag: 18.03.2027
+    - montag: 22.03.2027
+      donnerstag: 25.03.2027
+    - montag: 29.03.2027
       donnerstag: ""
-  samstag_titel: "Monatliche Samstagsreise"
-  samstag_zeit: "09:00–10:15 Uhr"
+  eyebrow: Jänner bis März 2027
+  samstag_titel: Monatliche Samstagsreise
+  samstag_zeit: 09:00–10:15 Uhr
+  kleingruppen_hinweis: Kleingruppen mit maximal 7 Teilnehmer:innen.
+  donnerstag_label: Donnerstagskurs
+  zeit: 19:00–20:15 Uhr
   samstage:
-    - "09.01.2027"
-    - "13.02.2027"
-    - "13.03.2027"
-  kleingruppen_hinweis: "Kleingruppen mit maximal 7 Teilnehmer:innen."
+    - 09.01.2027
+    - 13.02.2027
+    - 13.03.2027
 modelle:
-  eyebrow: "Flexible Teilnahme- und Kostenmodelle"
-  titel: "Finde das Modell, das zu dir passt."
-  einleitung: "Wähle das Teilnahmemodell, das am besten zu deinem Alltag, deinen persönlichen Zielen und deiner Yoga-Motivation passt."
+  eyebrow: Flexible Teilnahme- und Kostenmodelle
+  titel: Finde das Modell, das zu dir passt.
+  einleitung: Wähle das Teilnahmemodell, das am besten zu deinem Alltag, deinen
+    persönlichen Zielen und deiner Yoga-Motivation passt.
   angebote:
-    - titel: "All-in Winter.Journey"
-      preis: "325 €"
-      umfang: "Bis zu 25 Termine"
-      beschreibung: "Du möchtest möglichst viele Dein.Yog.A-Einheiten besuchen und dabei maximale Flexibilität genießen? Dann ist die All-in Winter.Journey das passende Modell."
+    - titel: All-in Winter.Journey
+      preis: 325 €
+      umfang: Bis zu 25 Termine
+      beschreibung: Du möchtest möglichst viele Dein.Yog.A-Einheiten besuchen und
+        dabei maximale Flexibilität genießen? Dann ist die All-in Winter.Journey
+        das passende Modell.
       leistungen:
-        - "Teilnahme an allen Einheiten der Winter.Journey"
-        - "Ein fixer Platz bei jeder Einheit"
-        - "Keine An- oder Abmeldung erforderlich"
-    - titel: "Fixer Montagskurs"
-      preis: "165 €"
-      umfang: "11 Termine"
-      beschreibung: "Mit diesem Modell sicherst du dir deinen fixen Platz im Montagskurs."
+        - Teilnahme an allen Einheiten der Winter.Journey möglich
+        - Ein fixer Platz bei jeder Einheit
+        - Keine An- oder Abmeldung erforderlich
+    - titel: Fixer Montagskurs
+      preis: 165 €
+      umfang: 11 Termine
+      beschreibung: Mit diesem Modell sicherst du dir deinen fixen Platz im Montagskurs.
       leistungen:
-        - "11 aufeinander abgestimmte Einheiten"
-        - "Bis zu 2 versäumte Termine können bei freien Plätzen innerhalb der Winter.Journey nachgeholt werden."
-    - titel: "Fixer Donnerstagskurs"
-      preis: "165 €"
-      umfang: "11 Termine"
-      beschreibung: "Mit diesem Modell sicherst du dir deinen fixen Platz im Donnerstagskurs."
+        - 11 aufeinander abgestimmte Einheiten
+        - Bis zu 2 versäumte Termine können bei freien Plätzen innerhalb der
+          Winter.Journey nachgeholt werden.
+    - titel: Fixer Donnerstagskurs
+      preis: 165 €
+      umfang: 11 Termine
+      beschreibung: Mit diesem Modell sicherst du dir deinen fixen Platz im Donnerstagskurs.
       leistungen:
-        - "11 aufeinander abgestimmte Einheiten"
-        - "Bis zu 2 versäumte Termine können bei freien Plätzen innerhalb der Winter.Journey nachgeholt werden."
-    - titel: "Samstagsreise"
-      preis: "54 €"
-      umfang: "3 Termine"
-      beschreibung: "Drei ausgewählte Yoga-Einheiten am Samstag – ideal, um deine Praxis zu vertiefen und dir bewusst Zeit für dich zu nehmen."
+        - 11 aufeinander abgestimmte Einheiten
+        - Bis zu 2 versäumte Termine können bei freien Plätzen innerhalb der
+          Winter.Journey nachgeholt werden.
+    - titel: Samstagsreise
+      preis: 54 €
+      umfang: 3 Termine
+      beschreibung: Drei ausgewählte Yoga-Einheiten am Samstag – ideal, um deine
+        Praxis zu vertiefen und dir bewusst Zeit für dich zu nehmen.
       leistungen: []
-    - titel: "Flexibler 10er-Block Winter.Journey"
-      preis: "160 €"
-      umfang: "10 Einheiten"
-      beschreibung: "Du möchtest deine Yoga-Termine individuell planen und flexibel gestalten?"
+    - titel: Flexibler 10er-Block Winter.Journey
+      preis: 165 €
+      umfang: 10 Einheiten
+      beschreibung: Du möchtest deine Yoga-Termine individuell planen und flexibel gestalten?
       leistungen:
-        - "Wähle zu Beginn der Winter.Journey deine 10 Wunscheinheiten aus."
-        - "Sichere dir damit deine Plätze für die ausgewählten Termine."
-        - "Bereits gebuchte Einheiten können innerhalb der Winter.Journey auf andere verfügbare Termine umgebucht werden."
-    - titel: "Einzel-Einheit"
-      preis: "20 €"
-      umfang: "Einzelbuchung"
-      beschreibung: "Du möchtest Dein.Yog.A unverbindlich kennenlernen oder gelegentlich an einzelnen Einheiten teilnehmen? Buche deine Yoga-Einheit ganz flexibel, sofern Plätze verfügbar sind."
+        - Wähle zu Beginn der Winter.Journey deine 10 Wunscheinheiten aus.
+        - Sichere dir damit deine Plätze für die ausgewählten Termine.
+        - Bereits gebuchte Einheiten können innerhalb der Winter.Journey auf
+          andere verfügbare Termine umgebucht werden.
+    - titel: Einzel-Einheit
+      preis: 20 €
+      umfang: Einzelbuchung
+      beschreibung: Du möchtest Dein.Yog.A unverbindlich kennenlernen oder
+        gelegentlich an einzelnen Einheiten teilnehmen? Buche deine Yoga-Einheit
+        ganz flexibel, sofern Plätze verfügbar sind.
       leistungen: []
   gruppenhinweis: "Kleingruppen: maximal 7 Teilnehmer:innen."
 early_bird:
-  eyebrow: "Dein Winter.Journey Vorteil"
-  titel: "Early Bird – Dein Winter.Journey Vorteil"
-  einleitung: "Buche bis einschließlich 21.12.2026 und sichere dir deinen exklusiven Frühbucherpreis!"
-  stichtag: "21.12.2026"
+  eyebrow: Dein Winter.Journey Vorteil
+  titel: Early Bird – Dein Winter.Journey Vorteil
+  einleitung: Buche bis einschließlich 21.12.2026 und sichere dir deinen
+    exklusiven Frühbucherpreis!
+  stichtag: 21.12.2026
   angebote:
-    - titel: "All-in Winter.Journey"
-      normalpreis: "325 €"
-      fruehbucherpreis: "300 €"
-    - titel: "Fixer Montagskurs | 11 Termine"
-      normalpreis: "165 €"
-      fruehbucherpreis: "155 €"
-    - titel: "Fixer Donnerstagskurs | 11 Termine"
-      normalpreis: "165 €"
-      fruehbucherpreis: "155 €"
-    - titel: "Samstagsreise | 3 Termine"
-      normalpreis: "54 €"
-      fruehbucherpreis: "50 €"
-    - titel: "Flexibler 10er-Block"
-      normalpreis: "160 €"
-      fruehbucherpreis: "150 €"
+    - titel: All-in Winter.Journey
+      normalpreis: 325 €
+      fruehbucherpreis: 300 €
+    - titel: Fixer Montagskurs | 11 Termine
+      normalpreis: 165 €
+      fruehbucherpreis: 155 €
+    - titel: Fixer Donnerstagskurs | 11 Termine
+      normalpreis: 165 €
+      fruehbucherpreis: 155 €
+    - titel: Samstagsreise | 3 Termine
+      normalpreis: 54 €
+      fruehbucherpreis: 50 €
+    - titel: Flexibler 10er-Block
+      normalpreis: 165 €
+      fruehbucherpreis: 155 €
 session:
-  eyebrow: "Dein Yoga in 75 Minuten"
-  titel: "So ist deine Dein.Yog.A Session aufgebaut"
+  eyebrow: Dein Yoga in 75 Minuten
+  titel: So ist deine Dein.Yog.A Session aufgebaut
   schritte:
-    - titel: "Ankommen & Durchatmen"
-      text: "Wir starten mit bewusster Atmung, sanften Atemübungen und einer entspannten Einstimmung. Du lässt den Alltag hinter dir und kommst ganz bei dir an."
-    - titel: "Bewegen & Kraft schöpfen"
-      text: "Im Hauptteil verbinden wir mobilisierende und dehnende Asanas mit kräftigenden, fließenden Vinyasa-Flows. Wir fördern Beweglichkeit, Stabilität und Körperbewusstsein und bringen Körper und Atem in Einklang."
-    - titel: "Loslassen & Entspannen"
-      text: "Mit einem sanften Cool-down lassen wir die Bewegung ausklingen und gleiten in Shavasana – eine wohltuende Endentspannung, um zur Ruhe zu kommen und neue Energie zu tanken."
-  zielgruppe_titel: "Für wen sind die Dein.Yog.A Sessions geeignet?"
-  zielgruppe_text: "Meine Einheiten richten sich an bewegliche Anfängerinnen und alle, die Freude an abwechslungsreicher Bewegung haben und ihre Kraft, Beweglichkeit und innere Balance weiterentwickeln möchten."
-  dauer: "Ca. 75 Minuten"
+    - titel: Ankommen & Durchatmen
+      text: Wir starten mit bewusster Atmung, sanften Atemübungen und einer
+        entspannten Einstimmung. Du lässt den Alltag hinter dir und kommst ganz
+        bei dir an.
+    - titel: Bewegen & Kraft schöpfen
+      text: Im Hauptteil verbinden wir mobilisierende und dehnende Asanas mit
+        kräftigenden, fließenden Vinyasa-Flows. Wir fördern Beweglichkeit,
+        Stabilität und Körperbewusstsein und bringen Körper und Atem in
+        Einklang.
+    - titel: Loslassen & Entspannen
+      text: Mit einem sanften Cool-down lassen wir die Bewegung ausklingen und gleiten
+        in Shavasana – eine wohltuende Endentspannung, um zur Ruhe zu kommen und
+        neue Energie zu tanken.
+  zielgruppe_titel: Für wen sind die Dein.Yog.A Sessions geeignet?
+  zielgruppe_text: Meine Einheiten richten sich an bewegliche Anfängerinnen und
+    alle, die Freude an abwechslungsreicher Bewegung haben und ihre Kraft,
+    Beweglichkeit und innere Balance weiterentwickeln möchten.
+  dauer: Ca. 75 Minuten
 wissen:
-  eyebrow: "Gut vorbereitet auf deine Praxis"
-  titel: "Alles, was du wissen solltest"
-  vorbereitung_titel: "Vor der Einheit"
-  vorbereitung_text: "Komm gerne ca. 10 Minuten vor der Einheit im Raum auf deiner Matte an – bei ruhiger Entspannungsmusik. Blöcke und Gurte sind vorhanden. Deine Yogamatte bring bitte selbst mit."
-  gesundheit_titel: "Achte auf dich"
-  gesundheit_text: "Bei gesundheitlichen Vorbelastungen kläre die Teilnahme vorab mit deinem Arzt ab. Grundsätzlich gilt, dass du auf dich selbst achtest und du für dein eigenes Wohlbefinden verantwortlich bist."
+  eyebrow: Gut vorbereitet auf deine Praxis
+  titel: Alles, was du wissen solltest
+  vorbereitung_titel: Vor der Einheit
+  vorbereitung_text: Komm gerne ca. 10 Minuten vor der Einheit im Raum auf deiner
+    Matte an – bei ruhiger Entspannungsmusik. Blöcke und Gurte sind vorhanden.
+    Deine Yogamatte bring bitte selbst mit.
+  gesundheit_titel: Achte auf dich
+  gesundheit_text: Bei gesundheitlichen Vorbelastungen kläre die Teilnahme vorab
+    mit deinem Arzt ab. Grundsätzlich gilt, dass du auf dich selbst achtest und
+    du für dein eigenes Wohlbefinden verantwortlich bist.
