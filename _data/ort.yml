@@ -17,7 +17,7 @@ location_images:
   - image: /images/uploads/yoga_6.jpeg
     alt: Kräftigende Yoga-Bewegung und Dehnung
   - image: /images/uploads/yoga_3.jpeg
-    alt: Ruhe und Entspannung
+    alt: Ruhe und Entspannung nach der Yoga-Einheit
 location_button_text: Jetzt anmelden!
 route_button_text: Route planen
 route_link: https://www.google.com/maps/search/?api=1&query=Im+J%C3%A4gerfeld+10%2C+2100+Korneuburg
