@@ -35,9 +35,13 @@ map_privacy_note: Die Karte wird erst geladen, wenn du aktiv auf den Button
   klickst. Dabei wird eine Verbindung zu Google hergestellt. Alternativ kannst
   du den Standort direkt in Google Maps öffnen.
 form_heading: Schreib mir – ich freue mich auf dich!
-form_intro: Nutze das Formular ab 03.12. für deine Kursanmeldung oder eine
-  persönliche Anfrage. Bitte schicke mir vorerst ein email. Ich melde mich
-  direkt bei dir zurück.
+form_intro: >-
+  Nutze das Formular erst ab 12.12. für deine Kursanmeldung - leider
+  funktioniert es noch nicht - so wie ich das gerne hätte. 
+
+  Bitte schicke mir ein email.
+
+  Herzlichen Dank!
 offer_options:
   - Bitte Angebot auswählen
   - Anmeldung zum fixen Montagskurs
