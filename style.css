@@ -407,3 +407,8 @@
   letter-spacing:.12em;
   text-transform:uppercase;
 }
+
+
+/* Rückmeldung bei fehlgeschlagener Formularübermittlung */
+.form-error{margin:0 0 1.5rem;padding:1rem 1.2rem;background:#fbefed;border:1px solid #e4c2bd;color:#823d35}
+.form-submit:disabled{opacity:.65;cursor:wait}
