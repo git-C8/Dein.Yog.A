@@ -3,7 +3,7 @@
   "meta_description": "Informationen zur Verarbeitung personenbezogener Daten bei Dein.Yog.A – Andrea Wimmer.",
   "eyebrow": "Dein.Yog.A · Datenschutz",
   "intro": "Der Schutz deiner persönlichen Daten ist mir ein wichtiges Anliegen. Hier erfährst du, welche personenbezogenen Daten im Zusammenhang mit dieser Website und meinen Angeboten verarbeitet werden.",
-  "stand": "28. November 2026",
+  "stand": "10. Dezember 2026",
   "sections": [
     {
       "title": "1. Verantwortliche Person",
@@ -61,14 +61,15 @@
     {
       "title": "6. Kontaktaufnahme",
       "paragraphs": [
-        "Wenn du mich per E-Mail, telefonisch oder über das Kontaktformular auf dieser Website kontaktierst, verarbeite ich deine Angaben zur Bearbeitung der Anfrage, zur Organisation von Kursanmeldungen und zur weiteren Kommunikation.",
-        "Dies betrifft insbesondere Vor- und Nachname, E-Mail-Adresse, Telefonnummer, gewünschtes Angebot bzw. Termin sowie den Inhalt deiner Nachricht und weitere freiwillige Angaben. Bitte übermittle über das Kontaktformular keine Diagnosen, medizinischen Befunde oder sonstigen besonders sensiblen Gesundheitsinformationen. Für gesundheitliche Hinweise im Zusammenhang mit einer Yogaeinheit kannst du mich persönlich kontaktieren.",
-        "Für die technische Übermittlung des Kontaktformulars nutze ich FormSubmit.co. Wenn du das Formular absendest, werden die von dir eingegebenen Daten an FormSubmit.co übermittelt, dort zur Spam-Prüfung verarbeitet und anschließend per E-Mail an mich weitergeleitet. FormSubmit.co kann dabei auch technische Informationen wie die aufrufende Seite und IP-bezogene Informationen zur Missbrauchs- und Spam-Abwehr verarbeiten. Nach Angaben des Anbieters werden Formularübermittlungen für bis zu 30 Tage gespeichert. Für den Spam-Schutz kann außerdem Google reCAPTCHA eingesetzt werden; dabei kann eine Verbindung zu Google hergestellt werden.",
-        "Die Übermittlung erfolgt zur Durchführung vorvertraglicher Maßnahmen bzw. zur Bearbeitung deiner Anfrage und – soweit eine Anmeldung erfolgt – zur Vorbereitung oder Abwicklung der Teilnahme. Soweit im Einzelfall erforderlich, stütze ich die Verarbeitung auf mein berechtigtes Interesse an einer sicheren und effizienten Kommunikation. Die Daten werden bei mir nur so lange gespeichert, wie dies zur Bearbeitung erforderlich ist oder gesetzliche Aufbewahrungspflichten bestehen. Die weitere Verarbeitung durch FormSubmit.co und gegebenenfalls Google richtet sich ergänzend nach deren Datenschutzbestimmungen."
+        "Wenn du mich per E-Mail, telefonisch oder über das Kontaktformular auf dieser Website kontaktierst, verarbeite ich deine Angaben zur Bearbeitung deiner Anfrage, zur Organisation von Kursanmeldungen und zur weiteren Kommunikation.",
+        "Über das Kontaktformular werden insbesondere Vor- und Nachname, E-Mail-Adresse, Telefonnummer, gewünschtes Angebot bzw. Termin, der Inhalt deiner Nachricht sowie – sofern eine Kursanmeldung erfolgt – die Bestätigung der Teilnahmebedingungen übermittelt. Zusätzlich können bei der technischen Übermittlung Metadaten wie IP-Adresse, Zeitpunkt der Übermittlung, Referrer-Informationen und technische Angaben zum Browser verarbeitet werden. Bitte übermittle über das Kontaktformular keine Diagnosen, medizinischen Befunde oder sonstigen besonders sensiblen Gesundheitsinformationen. Gesundheitliche Hinweise im Zusammenhang mit einer Yogaeinheit kannst du mir persönlich mitteilen.",
+        "Für die technische Entgegennahme, Spam-Prüfung und Weiterleitung des Kontaktformulars nutze ich Web3Forms, einen Dienst von Web3Creative. Web3Creative verarbeitet die übermittelten Formulardaten als Auftragsverarbeiter in meinem Auftrag und leitet die Nachricht an meine E-Mail-Adresse weiter. Die Übertragung erfolgt verschlüsselt über HTTPS/TLS. Nach den Angaben des Anbieters werden Formulareinsendungen standardmäßig bis zu drei Jahre gespeichert und danach automatisch gelöscht; die konkrete Speicherdauer kann von den Einstellungen des jeweiligen Tarifs bzw. Formulars abhängen. Serverprotokolle werden laut Anbieter regelmäßig gelöscht.",
+        "Web3Creative betreibt den Dienst von Indien aus und setzt für die technische Infrastruktur weitere Dienstleister ein. Dazu zählen insbesondere Amazon Web Services (Hosting, Datenbank und E-Mail-Zustellung), Cloudflare (Netzwerk- und Sicherheitsdienste) und Hetzner (Anwendungsinfrastruktur). Zur Spam- und Missbrauchsabwehr können – abhängig von den eingesetzten Schutzmechanismen – auch die IP-Adresse und E-Mail-Adresse an CleanTalk bzw. Akismet übermittelt werden. Web3Forms stellt ein Data Processing Agreement (DPA) bereit und beschreibt für erforderliche Übermittlungen aus dem EWR Standardvertragsklauseln als Transfergarantie. Eine Verarbeitung in Staaten außerhalb des EWR, insbesondere Indien und je nach Infrastruktur auch weiteren Drittstaaten, kann daher nicht ausgeschlossen werden.",
+        "Die Verarbeitung erfolgt zur Durchführung vorvertraglicher Maßnahmen bzw. zur Bearbeitung deiner Anfrage und – soweit eine Anmeldung erfolgt – zur Vorbereitung oder Abwicklung der Teilnahme gemäß Art. 6 Abs. 1 lit. b DSGVO. Soweit eine Anfrage nicht auf einen Vertragsabschluss gerichtet ist, erfolgt die Bearbeitung auf Grundlage meines berechtigten Interesses an einer effizienten Kommunikation gemäß Art. 6 Abs. 1 lit. f DSGVO. Bei mir werden die Daten nur so lange gespeichert, wie dies zur Bearbeitung erforderlich ist oder gesetzliche Aufbewahrungspflichten bestehen. Für die Verarbeitung durch Web3Forms gelten ergänzend die Datenschutzbestimmungen und das DPA des Anbieters."
       ],
       "bullets": [],
-      "link_label": "",
-      "link_url": ""
+      "link_label": "Web3Forms – Data Processing Agreement (DPA)",
+      "link_url": "https://web3forms.com/dpa"
     },
     {
       "title": "7. Yoga-Anmeldungen und Terminverwaltung über TERMINO",
@@ -192,11 +193,11 @@
       "title": "17. Empfänger und Weitergabe personenbezogener Daten",
       "paragraphs": [
         "Eine Weitergabe personenbezogener Daten erfolgt nur, soweit hierfür eine Rechtsgrundlage besteht und dies für die jeweiligen Zwecke erforderlich ist. Je nach Sachverhalt können insbesondere folgende Empfänger bzw. Dienstleister eingebunden sein:",
-        "FormSubmit.co (Formularübermittlung, Spam-Prüfung und Weiterleitung der Kontakt- und Anmeldedaten per E-Mail), Google bzw. Google Ireland Limited (Google Maps nach aktivem Laden der Karte sowie gegebenenfalls Google reCAPTCHA im Rahmen der Spam-Prüfung), Microsoft (E-Mail-Kommunikation über Hotmail/Outlook), GitHub (Website-Hosting), Google (Google Analytics 4 ausschließlich nach deiner Einwilligung) sowie das Bundeskanzleramt Österreich (TERMINO)."
+        "Web3Creative / Web3Forms (Entgegennahme, technische Verarbeitung, Spam-Prüfung und Weiterleitung der Kontakt- und Anmeldedaten), dessen Unterauftragsverarbeiter Amazon Web Services, Cloudflare und Hetzner sowie – abhängig von den eingesetzten Spam-Schutzmechanismen – CleanTalk und Akismet; Google bzw. Google Ireland Limited (Google Maps nach aktivem Laden der Karte und Google Analytics 4 ausschließlich nach deiner Einwilligung); Microsoft (E-Mail-Kommunikation über Hotmail/Outlook); GitHub (Website-Hosting); das Bundeskanzleramt Österreich (TERMINO) sowie WhatsApp Ireland Limited (wenn du WhatsApp freiwillig zur Kommunikation nutzt)."
       ],
       "bullets": [
         "Hosting- und IT-Dienstleister (insbesondere GitHub)",
-        "Formular- und Spam-Schutz-Dienstleister (FormSubmit.co und gegebenenfalls Google reCAPTCHA)",
+        "Web3Creative / Web3Forms und dessen Unterauftragsverarbeiter (Amazon Web Services, Cloudflare, Hetzner sowie gegebenenfalls CleanTalk und Akismet)",
         "Google Ireland Limited bzw. verbundene Google-Unternehmen (Google Maps nach aktivem Laden der Karte sowie Google Analytics 4 ausschließlich nach vorheriger Einwilligung)",
         "Anbieter von Buchungs- und Terminverwaltungssystemen (insbesondere TERMINO)",
         "Anbieter von E-Mail- und Kommunikationsdiensten (insbesondere Microsoft und WhatsApp)",
@@ -204,8 +205,8 @@
         "Banken und Zahlungsdienstleister",
         "Zuständige Behörden bei entsprechender gesetzlicher Verpflichtung"
       ],
-      "link_label": "Datenschutzhinweise von FormSubmit.co",
-      "link_url": "https://formsubmit.co/privacy.pdf"
+      "link_label": "Datenschutzerklärung von Web3Forms",
+      "link_url": "https://web3forms.com/privacy"
     },
     {
       "title": "18. Speicherdauer und Löschung",
