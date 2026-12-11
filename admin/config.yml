@@ -11,8 +11,8 @@ media_folder: "images/uploads"
 public_folder: "/images/uploads"
 
 collections:
-  - name: "willkommen"
-    label: "Willkommen"
+  - name: "startseite"
+    label: "Startseite"
     files:
       - name: "willkommen"
         label: "Willkommen – Startbereich"
@@ -30,9 +30,6 @@ collections:
           - { label: "Abschlusssatz", name: "intro_closing", widget: "string" }
           - { label: "Bild", name: "intro_image", widget: "image" }
 
-  - name: "saison"
-    label: "Saison"
-    files:
       - name: "saison"
         label: "Saison – Winter.Journey"
         file: "_data/saison.yml"
@@ -51,9 +48,6 @@ collections:
           - { label: "Button-Beschriftung", name: "journey_button_text", widget: "string" }
           - { label: "Button-Link", name: "journey_button_link", widget: "string" }
 
-  - name: "ort"
-    label: "Ort"
-    files:
       - name: "ort"
         label: "Ort – Dein Platz zum Ankommen"
         file: "_data/ort.yml"
@@ -76,9 +70,6 @@ collections:
           - { label: "Route-Button", name: "route_button_text", widget: "string" }
           - { label: "Routen-Link", name: "route_link", widget: "string" }
 
-  - name: "geschenk"
-    label: "Geschenk"
-    files:
       - name: "geschenk"
         label: "Geschenk – Abschlussbereich"
         file: "_data/geschenk.yml"
@@ -88,8 +79,8 @@ collections:
           - { label: "Textzeile 2", name: "cta_line_two", widget: "text" }
           - { label: "Button-Beschriftung", name: "cta_button_text", widget: "string" }
 
-  - name: "yoga-fuer-dich"
-    label: "Dein.Yog.A für Dich"
+  - name: "angebote"
+    label: "Angebote"
     files:
       - name: "yoga-fuer-dich"
         label: "Angebotsseite bearbeiten"
@@ -193,8 +184,25 @@ collections:
               - { label: "Gesundheit – Überschrift", name: "gesundheit_titel", widget: "string" }
               - { label: "Gesundheit – Text", name: "gesundheit_text", widget: "text" }
 
-  - name: "seiten"
-    label: "Weitere Seiten"
+      - name: "retreat"
+        label: "Dein.Yog.Art of Retreat"
+        file: "_data/retreat.yml"
+        fields:
+          - { label: "Seitentitel", name: "title", widget: "string" }
+          - { label: "Kleine Überschrift im Einstieg", name: "eyebrow", widget: "string" }
+          - { label: "SEO-Beschreibung", name: "meta_description", widget: "text" }
+          - { label: "Einleitung", name: "intro", widget: "text" }
+          - { label: "Kleine Überschrift im Hauptbereich", name: "section_eyebrow", widget: "string" }
+          - { label: "Überschrift im Hauptbereich", name: "section_title", widget: "string" }
+          - { label: "Beschreibung des Retreats", name: "body", widget: "text" }
+          - { label: "Kleine Überschrift im Kontaktbereich", name: "cta_eyebrow", widget: "string" }
+          - { label: "Überschrift im Kontaktbereich", name: "cta_title", widget: "string" }
+          - { label: "Kontakttext", name: "cta_text", widget: "text" }
+          - { label: "Button-Beschriftung", name: "button_text", widget: "string" }
+          - { label: "Button-Link", name: "button_link", widget: "string" }
+
+  - name: "ueber-andrea"
+    label: "Über Andrea"
     files:
       - name: "ueber-andrea"
         label: "Über Andrea"
@@ -237,46 +245,10 @@ collections:
           - { label: "Abschlusstext", name: "closing_text", widget: "text" }
           - { label: "Grußformel", name: "signoff", widget: "string" }
           - { label: "Unterschrift", name: "signature", widget: "string" }
-      - name: "retreat"
-        label: "Dein.Yog.Art of Retreat"
-        file: "_data/retreat.yml"
-        fields:
-          - { label: "Seitentitel", name: "title", widget: "string" }
-          - { label: "Kleine Überschrift im Einstieg", name: "eyebrow", widget: "string" }
-          - { label: "SEO-Beschreibung", name: "meta_description", widget: "text" }
-          - { label: "Einleitung", name: "intro", widget: "text" }
-          - { label: "Kleine Überschrift im Hauptbereich", name: "section_eyebrow", widget: "string" }
-          - { label: "Überschrift im Hauptbereich", name: "section_title", widget: "string" }
-          - { label: "Beschreibung des Retreats", name: "body", widget: "text" }
-          - { label: "Kleine Überschrift im Kontaktbereich", name: "cta_eyebrow", widget: "string" }
-          - { label: "Überschrift im Kontaktbereich", name: "cta_title", widget: "string" }
-          - { label: "Kontakttext", name: "cta_text", widget: "text" }
-          - { label: "Button-Beschriftung", name: "button_text", widget: "string" }
-          - { label: "Button-Link", name: "button_link", widget: "string" }
-      - name: "impressum"
-        label: "Impressum"
-        file: "_data/impressum.yml"
-        fields:
-          - { label: "Seitentitel", name: "title", widget: "string" }
-          - { label: "SEO-Beschreibung", name: "meta_description", widget: "text" }
-          - { label: "Kleine Überschrift", name: "eyebrow", widget: "string" }
-          - { label: "Einleitung", name: "intro", widget: "text" }
-          - { label: "Name", name: "name", widget: "string" }
-          - { label: "Marke / Auftritt", name: "brand", widget: "string" }
-          - { label: "Straße und Hausnummer", name: "street", widget: "string" }
-          - { label: "PLZ und Ort", name: "postal_city", widget: "string" }
-          - { label: "Land", name: "country", widget: "string" }
-          - { label: "Telefon (Anzeige)", name: "phone_display", widget: "string" }
-          - { label: "Telefon (Link)", name: "phone_link", widget: "string" }
-          - { label: "E-Mail", name: "email", widget: "string" }
-          - { label: "Website", name: "website", widget: "string" }
-          - { label: "Tätigkeitsbereich – Überschrift", name: "activity_heading", widget: "string" }
-          - { label: "Tätigkeitsbereich – Text", name: "activity_text", widget: "text" }
-          - { label: "Umsatzsteuer – Überschrift", name: "vat_heading", widget: "string" }
-          - { label: "Umsatzsteuer – Text", name: "vat_text", widget: "text" }
-          - { label: "Blattlinie – Überschrift", name: "editorial_heading", widget: "string" }
-          - { label: "Blattlinie – Text", name: "editorial_text", widget: "text" }
 
+  - name: "kontakt-anmeldung"
+    label: "Kontakt & Anmeldung"
+    files:
       - name: "kontakt"
         label: "Kontakt & Anmeldung"
         file: "_data/kontakt.yml"
@@ -322,6 +294,34 @@ collections:
           - { label: "Hinweis nach Anmeldung", name: "confirmation_note", widget: "text" }
           - { label: "Grußformel", name: "signoff", widget: "string" }
           - { label: "Unterschrift", name: "signature", widget: "string" }
+
+  - name: "rechtliches"
+    label: "Rechtliches"
+    files:
+      - name: "impressum"
+        label: "Impressum"
+        file: "_data/impressum.yml"
+        fields:
+          - { label: "Seitentitel", name: "title", widget: "string" }
+          - { label: "SEO-Beschreibung", name: "meta_description", widget: "text" }
+          - { label: "Kleine Überschrift", name: "eyebrow", widget: "string" }
+          - { label: "Einleitung", name: "intro", widget: "text" }
+          - { label: "Name", name: "name", widget: "string" }
+          - { label: "Marke / Auftritt", name: "brand", widget: "string" }
+          - { label: "Straße und Hausnummer", name: "street", widget: "string" }
+          - { label: "PLZ und Ort", name: "postal_city", widget: "string" }
+          - { label: "Land", name: "country", widget: "string" }
+          - { label: "Telefon (Anzeige)", name: "phone_display", widget: "string" }
+          - { label: "Telefon (Link)", name: "phone_link", widget: "string" }
+          - { label: "E-Mail", name: "email", widget: "string" }
+          - { label: "Website", name: "website", widget: "string" }
+          - { label: "Tätigkeitsbereich – Überschrift", name: "activity_heading", widget: "string" }
+          - { label: "Tätigkeitsbereich – Text", name: "activity_text", widget: "text" }
+          - { label: "Umsatzsteuer – Überschrift", name: "vat_heading", widget: "string" }
+          - { label: "Umsatzsteuer – Text", name: "vat_text", widget: "text" }
+          - { label: "Blattlinie – Überschrift", name: "editorial_heading", widget: "string" }
+          - { label: "Blattlinie – Text", name: "editorial_text", widget: "text" }
+
       - name: "teilnahmebedingungen"
         label: "Teilnahmebedingungen"
         file: "_data/teilnahmebedingungen.yml"
